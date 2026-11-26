@@ -1,0 +1,17 @@
+{
+  "_note": "German texts that differ in a BJJ club: «Graduierung» instead of «Prüfung» (belts are awarded, usually without an exam). To be confirmed by the native reviewer (docs/i18n/de-review.xlsx, sheet BJJ-Verein).",
+  "examSectionTitle": "Graduierung zum nächsten Gürtel",
+  "checklistTitle": "Graduierungs-Checkliste",
+  "examNotesLabel": "Notizen zur Graduierung",
+  "examNoteHint": "Notiz zur Graduierung hinzufügen…",
+  "admitButton": "Zur Graduierung zulassen",
+  "admittedLabel": "Zur Graduierung zugelassen",
+  "examSessionsTitle": "Graduierungen",
+  "newExamSession": "Neue Graduierung",
+  "noExamSessions": "Noch keine Graduierungen",
+  "sharingBelts": "Gürtel und Graduierungen",
+  "journeyReadyTitle": "Bereit für die Graduierung",
+  "weekReady": "Bereit für die Graduierung: {names}",
+  "weekReadyNone": "Noch ist niemand vollständig bereit für eine Graduierung",
+  "passportExamPassed": "Graduierung erhalten"
+}

@@ -1,0 +1,340 @@
+{
+ "source": "template",
+ "note": {
+  "he": "שבלונה, המועדון בודק",
+  "ru": "Шаблон, клуб проверяет",
+  "en": "Template, the club checks it",
+  "de": "Vorlage, der Verein prüft sie"
+ },
+ "belts": [
+  {
+   "belt": "brown",
+   "title": "חגורה חומה",
+   "pageUrl": "template",
+   "sections": [
+    {
+     "title": "גוקיו: קבוצה 1",
+     "items": [
+      {
+       "name": "דה אשי בראי",
+       "technique": "de-ashi-harai"
+      },
+      {
+       "name": "היזה גורומה",
+       "technique": "hiza-guruma"
+      },
+      {
+       "name": "ססה צ'ורי קומי אשי",
+       "technique": "sasae-tsurikomi-ashi"
+      },
+      {
+       "name": "אוקי גושי",
+       "technique": "uki-goshi"
+      },
+      {
+       "name": "או סוטו גארי",
+       "technique": "o-soto-gari"
+      },
+      {
+       "name": "או גושי",
+       "technique": "o-goshi"
+      },
+      {
+       "name": "או אוצ'י גארי",
+       "technique": "o-uchi-gari"
+      },
+      {
+       "name": "שהו נגה",
+       "technique": "seoi-nage"
+      }
+     ]
+    },
+    {
+     "title": "גוקיו: קבוצה 2",
+     "items": [
+      {
+       "name": "קו סוטו גארי",
+       "technique": "ko-soto-gari"
+      },
+      {
+       "name": "קו אוצ'י גארי",
+       "technique": "ko-uchi-gari"
+      },
+      {
+       "name": "קושי גורומה",
+       "technique": "koshi-guruma"
+      },
+      {
+       "name": "צורי קומי גושי",
+       "technique": "tsurikomi-goshi"
+      },
+      {
+       "name": "אוקורי אשי בראי",
+       "technique": "okuri-ashi-harai"
+      },
+      {
+       "name": "טאי אוטושי",
+       "technique": "tai-otoshi"
+      },
+      {
+       "name": "הראי גושי",
+       "technique": "harai-goshi"
+      },
+      {
+       "name": "אוצ'י מטה",
+       "technique": "uchi-mata"
+      }
+     ]
+    },
+    {
+     "title": "גוקיו: קבוצה 3",
+     "items": [
+      {
+       "name": "קו סוטו גקה",
+       "technique": "ko-soto-gake"
+      },
+      {
+       "name": "צורי גושי",
+       "technique": "tsuri-goshi"
+      },
+      {
+       "name": "יוקו אוטושי",
+       "technique": "yoko-otoshi"
+      },
+      {
+       "name": "אשי גורומה",
+       "technique": "ashi-guruma"
+      },
+      {
+       "name": "הנה גושי",
+       "technique": "hane-goshi"
+      },
+      {
+       "name": "הראי צורי קומי אשי",
+       "technique": "harai-tsurikomi-ashi"
+      },
+      {
+       "name": "טומוה נגה",
+       "technique": "tomoe-nage"
+      },
+      {
+       "name": "קטה גורומה",
+       "technique": "kata-guruma"
+      }
+     ]
+    },
+    {
+     "title": "גוקיו: קבוצה 4",
+     "items": [
+      {
+       "name": "סומי גאשי",
+       "technique": "sumi-gaeshi"
+      },
+      {
+       "name": "טאני אוטושי",
+       "technique": "tani-otoshi"
+      },
+      {
+       "name": "האנה מקיקומי",
+       "technique": "hane-makikomi"
+      },
+      {
+       "name": "סוקואי נגה",
+       "technique": "sukui-nage"
+      },
+      {
+       "name": "אוטסורי גושי",
+       "technique": "utsuri-goshi"
+      },
+      {
+       "name": "או גורומה",
+       "technique": "o-guruma"
+      },
+      {
+       "name": "סוטו מקיקומי",
+       "technique": "soto-makikomi"
+      },
+      {
+       "name": "אוקי אוטושי",
+       "technique": "uki-otoshi"
+      }
+     ]
+    },
+    {
+     "title": "גוקיו: קבוצה 5",
+     "items": [
+      {
+       "name": "או סוטו גורומה",
+       "technique": "o-soto-guruma"
+      },
+      {
+       "name": "אוקי וואזה",
+       "technique": "uki-waza"
+      },
+      {
+       "name": "יוקו וואקארה",
+       "technique": "yoko-wakare"
+      },
+      {
+       "name": "יוקו גורומה",
+       "technique": "yoko-guruma"
+      },
+      {
+       "name": "אושירו גושי",
+       "technique": "ushiro-goshi"
+      },
+      {
+       "name": "אורה נגה",
+       "technique": "ura-nage"
+      },
+      {
+       "name": "סומי אוטושי",
+       "technique": "sumi-otoshi"
+      },
+      {
+       "name": "יוקו גקה",
+       "technique": "yoko-gake"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "belt": "black",
+   "title": "חגורה שחורה",
+   "pageUrl": "template",
+   "sections": [
+    {
+     "title": "נאגה נו קאטה",
+     "items": [
+      {
+       "name": "אוקי אוטושי",
+       "technique": "uki-otoshi"
+      },
+      {
+       "name": "שהו נגה",
+       "technique": "seoi-nage"
+      },
+      {
+       "name": "קטה גורומה",
+       "technique": "kata-guruma"
+      },
+      {
+       "name": "אוקי גושי",
+       "technique": "uki-goshi"
+      },
+      {
+       "name": "הראי גושי",
+       "technique": "harai-goshi"
+      },
+      {
+       "name": "צורי קומי גושי",
+       "technique": "tsurikomi-goshi"
+      },
+      {
+       "name": "אוקורי אשי בראי",
+       "technique": "okuri-ashi-harai"
+      },
+      {
+       "name": "ססה צ'ורי קומי אשי",
+       "technique": "sasae-tsurikomi-ashi"
+      },
+      {
+       "name": "אוצ'י מטה",
+       "technique": "uchi-mata"
+      },
+      {
+       "name": "טומוה נגה",
+       "technique": "tomoe-nage"
+      },
+      {
+       "name": "אורה נגה",
+       "technique": "ura-nage"
+      },
+      {
+       "name": "סומי גאשי",
+       "technique": "sumi-gaeshi"
+      },
+      {
+       "name": "יוקו גקה",
+       "technique": "yoko-gake"
+      },
+      {
+       "name": "יוקו גורומה",
+       "technique": "yoko-guruma"
+      },
+      {
+       "name": "אוקי וואזה",
+       "technique": "uki-waza"
+      }
+     ]
+    },
+    {
+     "title": "קטמה נו קאטה",
+     "items": [
+      {
+       "name": "קסה קטמה",
+       "technique": "kesa-gatame"
+      },
+      {
+       "name": "קטה גטמה",
+       "technique": "kata-gatame"
+      },
+      {
+       "name": "קמי שיהו גטמה",
+       "technique": "kami-shiho-gatame"
+      },
+      {
+       "name": "יוקו שיהו גטמה",
+       "technique": "yoko-shiho-gatame"
+      },
+      {
+       "name": "קוזורה קמי שיהו גטמה",
+       "technique": "kuzure-kami-shiho-gatame"
+      },
+      {
+       "name": "קאטה ז'וזי ג'ימה",
+       "technique": "kata-juji-jime"
+      },
+      {
+       "name": "האדקה שימה",
+       "technique": "hadaka-jime"
+      },
+      {
+       "name": "אוקורי ארי שימה",
+       "technique": "okuri-eri-jime"
+      },
+      {
+       "name": "קאטה הא שימה",
+       "technique": "kata-ha-jime"
+      },
+      {
+       "name": "גיאקו ז'וזי ג'ימה",
+       "technique": "gyaku-juji-jime"
+      },
+      {
+       "name": "אודה גרמה",
+       "technique": "ude-garami"
+      },
+      {
+       "name": "ז'וזי גטמה",
+       "technique": "ude-hishigi-juji-gatame"
+      },
+      {
+       "name": "אודה גטמה",
+       "technique": "ude-hishigi-ude-gatame"
+      },
+      {
+       "name": "היזה גטמה",
+       "technique": "ude-hishigi-hiza-gatame"
+      },
+      {
+       "name": "אשי גארמי",
+       "technique": "ashi-garami"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
